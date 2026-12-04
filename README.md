@@ -81,3 +81,7 @@ plots/     figures used above
 - Turner et al. (2023). [Steering Language Models With Activation Engineering](https://arxiv.org/abs/2308.10248). Changing behaviour by adding a vector to the activations.
 - Li et al. (2023). [Inference-Time Intervention: Eliciting Truthful Answers from a Language Model](https://arxiv.org/abs/2306.03341). Shifting activations along "truthful" directions to reduce false answers.
 - Betley et al. (2025). [Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs](https://arxiv.org/abs/2502.17424). Why monitoring traits matters: narrow fine-tuning can shift a model's whole persona.
+
+**Wider context**
+
+- Amodei, D. (2025). [The Urgency of Interpretability](https://darioamodei.com/post/the-urgency-of-interpretability). Essay by Anthropic's CEO on why society needs to understand what happens inside AI models before they become more powerful.
