@@ -1,0 +1,7 @@
+torch
+transformers
+accelerate
+anthropic
+pandas
+numpy
+matplotlib
