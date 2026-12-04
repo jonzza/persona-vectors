@@ -74,6 +74,26 @@ plots/     figures used above
 
 `data/` contains the hallucination prompts, extraction questions and judge prompts from the paper's repository ([safety-research/persona_vectors](https://github.com/safety-research/persona_vectors)), plus our own test questions.
 
-## Reference
+## References
 
-Chen, R., Arditi, A., Sleight, H., Evans, O., & Lindsey, J. (2025). *Persona Vectors: Monitoring and Controlling Character Traits in Language Models.* arXiv:2507.21509.
+**Main paper**
+
+- Chen, R., Arditi, A., Sleight, H., Evans, O., & Lindsey, J. (2025). [Persona Vectors: Monitoring and Controlling Character Traits in Language Models](https://arxiv.org/abs/2507.21509). arXiv:2507.21509. Code: [safety-research/persona_vectors](https://github.com/safety-research/persona_vectors).
+
+**Steering with activation directions**
+
+- Turner et al. (2023). [Steering Language Models With Activation Engineering](https://arxiv.org/abs/2308.10248). Adding a vector to the activations to change behaviour (ActAdd).
+- Panickssery (Rimsky) et al. (2024). [Steering Llama 2 via Contrastive Activation Addition](https://arxiv.org/abs/2312.06681). The difference-of-means method used here, applied to sycophancy and other behaviours.
+- Zou et al. (2023). [Representation Engineering: A Top-Down Approach to AI Transparency](https://arxiv.org/abs/2310.01405). Reading and controlling concepts such as honesty from activations.
+- [Identifying and Manipulating Personality Traits in LLMs Through Activation Engineering](https://arxiv.org/abs/2412.10427) (2024). Personality steering in the same spirit.
+
+**Truthfulness and hallucination inside the model**
+
+- Li et al. (2023). [Inference-Time Intervention: Eliciting Truthful Answers from a Language Model](https://arxiv.org/abs/2306.03341). Shifting activations along "truthful" directions.
+- Marks & Tegmark (2023). [The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations](https://arxiv.org/abs/2310.06824). True and false statements are linearly separable in activations.
+
+**Single directions for behaviour, and why traits matter for safety**
+
+- Arditi et al. (2024). [Refusal in Language Models Is Mediated by a Single Direction](https://arxiv.org/abs/2406.11717). One direction controls whether a model refuses.
+- Betley et al. (2025). [Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs](https://arxiv.org/abs/2502.17424). Fine-tuning on a narrow task can shift the model's whole persona, the problem persona vectors aim to monitor.
+- Templeton et al. (2024). [Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet](https://transformer-circuits.pub/2024/scaling-monosemanticity/). Interpretable features, including persona-like ones, found with sparse autoencoders.
